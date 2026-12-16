@@ -114,7 +114,7 @@ export class IsotopicDistribution {
       let absoluteCharge = Math.abs(charge);
       if (charge || this.allowNeutral) {
         for (let isotope of part.isotopesInfo.isotopes) {
-          if (isotope.number < 0) return { array: [] };
+          if (isotope.number < 0) return new Distribution();
           if (isotope.number > 0) {
             const newDistribution = structuredClone(isotope.distribution);
             if (this.fwhm === MINIMAL_FWHM) {
