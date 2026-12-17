@@ -20,12 +20,12 @@
   "homepage": "https://github.com/cheminfo/mass-tools/tree/main/packages/emdb#readme",
   "dependencies": {
     "@lukeed/uuid": "^2.0.1",
-    "cheminfo-types": "^1.15.0",
+    "cheminfo-types": "^1.16.0",
     "isotopic-distribution": "^3.8.3",
     "mf-generator": "^3.3.26",
-    "ml-fcnnls": "^2.1.0",
-    "ml-matrix": "^6.12.2",
-    "ml-spectra-processing": "^14.28.1",
+    "ml-fcnnls": "^3.1.0",
+    "ml-matrix": "^6.15.1",
+    "ml-spectra-processing": "^14.35.1",
     "ms-spectrum": "^3.12.2"
   },
   "devDependencies": {

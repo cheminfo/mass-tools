@@ -20,19 +20,19 @@
   "homepage": "https://github.com/cheminfo/mass-tools/tree/main/packages/emdb#readme",
   "dependencies": {
     "chemical-elements": "^2.3.3",
-    "cheminfo-types": "^1.15.0",
+    "cheminfo-types": "^1.16.0",
     "is-any-array": "^3.0.0",
     "mf-finder": "^3.4.26",
     "mf-parser": "^3.9.4",
     "mf-utilities": "^3.5.9",
-    "ml-gsd": "^14.2.1",
+    "ml-gsd": "^14.3.2",
     "ml-regression-power": "^3.0.0",
-    "ml-spectra-processing": "^14.28.1",
+    "ml-spectra-processing": "^14.35.1",
     "peaks-similarity": "^3.1.1",
     "xy-parser": "^6.0.1"
   },
   "devDependencies": {
     "jest-matcher-deep-close-to": "^3.0.2",
-    "spectrum-generator": "^8.2.0"
+    "spectrum-generator": "^8.2.2"
   }
 }
