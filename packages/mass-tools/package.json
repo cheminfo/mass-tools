@@ -1,6 +1,6 @@
 {
   "name": "mass-tools",
-  "version": "2.3.15",
+  "version": "2.3.16",
   "main": "lib/src/index.js",
   "description": "Many tools allowing to analyze mass spectra",
   "files": [
@@ -21,21 +21,21 @@
     "atom-sorter": "^2.2.1",
     "chemical-elements": "^2.3.3",
     "chemical-groups": "^2.2.4",
-    "emdb": "^3.5.6",
-    "isotopic-distribution": "^3.8.3",
+    "emdb": "^3.5.7",
+    "isotopic-distribution": "^3.8.4",
     "mass-fragmentation": "^1.13.2",
-    "mf-from-atomic-ratio": "^1.2.27",
+    "mf-from-atomic-ratio": "^1.2.28",
     "mf-from-ea": "^2.1.26",
-    "mf-generator": "^3.3.26",
+    "mf-generator": "^3.3.27",
     "mf-parser": "^3.9.4",
     "mf-utilities": "^3.5.9",
-    "mfs-deconvolution": "^2.5.6",
-    "ms-report": "^3.2.28",
-    "ms-spectrum": "^3.12.2",
+    "mfs-deconvolution": "^2.5.7",
+    "ms-report": "^3.2.29",
+    "ms-spectrum": "^3.12.3",
     "nucleotide": "^3.2.19",
-    "octochemdb": "^2.13.3",
+    "octochemdb": "^2.13.4",
     "peaks-similarity": "^3.1.1",
-    "peptide": "^2.4.4",
+    "peptide": "^2.4.5",
     "sum-object-keys": "^1.0.2"
   }
 }

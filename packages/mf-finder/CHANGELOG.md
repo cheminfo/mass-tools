@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.4.27](https://github.com/cheminfo/mass-tools/compare/mf-finder@3.4.26...mf-finder@3.4.27) (2026-12-17)
+
+**Note:** Version bump only for package mf-finder
+
+
+
+
+
 ## [3.4.26](https://github.com/cheminfo/mass-tools/compare/mf-finder@3.4.25...mf-finder@3.4.26) (2026-11-23)
 
 

@@ -1,6 +1,6 @@
 {
   "name": "mf-from-atomic-ratio",
-  "version": "1.2.27",
+  "version": "1.2.28",
   "description": "Find a molecular formula from atomic ratio",
   "main": "lib/src/index.js",
   "files": [
@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/cheminfo/mass-tools/tree/main/packages/mf-from-atomic-ratio#readme",
   "dependencies": {
-    "mf-generator": "^3.3.26",
+    "mf-generator": "^3.3.27",
     "mf-parser": "^3.9.4"
   },
   "devDependencies": {

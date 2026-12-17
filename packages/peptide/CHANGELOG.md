@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.4.5](https://github.com/cheminfo/mass-tools/compare/peptide@2.4.4...peptide@2.4.5) (2026-12-17)
+
+
+### Bug Fixes
+
+* update ml-gsd, spectrum-generator and ml-fcnnls ([#354](https://github.com/cheminfo/mass-tools/issues/354)) ([43ec22f](https://github.com/cheminfo/mass-tools/commit/43ec22f04f9b0bbec6a9429a1d915c962eab24ea))
+
+
+
+
+
 ## [2.4.4](https://github.com/cheminfo/mass-tools/compare/peptide@2.4.3...peptide@2.4.4) (2026-11-23)
 
 **Note:** Version bump only for package peptide

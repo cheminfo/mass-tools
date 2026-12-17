@@ -1,6 +1,6 @@
 {
   "name": "mf-global",
-  "version": "3.1.38",
+  "version": "3.1.39",
   "description": "Various libraries to deal with molecular formula and mass spectra",
   "main": "lib/src/index.js",
   "files": [
@@ -21,13 +21,13 @@
   "dependencies": {
     "chemical-elements": "^2.3.3",
     "chemical-groups": "^2.2.4",
-    "emdb": "^3.5.6",
-    "isotopic-distribution": "^3.8.3",
-    "mf-generator": "^3.3.26",
+    "emdb": "^3.5.7",
+    "isotopic-distribution": "^3.8.4",
+    "mf-generator": "^3.3.27",
     "mf-parser": "^3.9.4",
-    "ms-report": "^3.2.28",
-    "ms-spectrum": "^3.12.2",
+    "ms-report": "^3.2.29",
+    "ms-spectrum": "^3.12.3",
     "nucleotide": "^3.2.19",
-    "peptide": "^2.4.4"
+    "peptide": "^2.4.5"
   }
 }

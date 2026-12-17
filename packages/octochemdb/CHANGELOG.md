@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.13.4](https://github.com/cheminfo/mass-tools/compare/octochemdb@2.13.3...octochemdb@2.13.4) (2026-12-17)
+
+**Note:** Version bump only for package octochemdb
+
+
+
+
+
 ## [2.13.3](https://github.com/cheminfo/mass-tools/compare/octochemdb@2.13.2...octochemdb@2.13.3) (2026-11-23)
 
 **Note:** Version bump only for package octochemdb

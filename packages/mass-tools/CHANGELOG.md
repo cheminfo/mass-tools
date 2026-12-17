@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.3.16](https://github.com/cheminfo/mass-tools/compare/mass-tools@2.3.15...mass-tools@2.3.16) (2026-12-17)
+
+**Note:** Version bump only for package mass-tools
+
+
+
+
+
 ## [2.3.15](https://github.com/cheminfo/mass-tools/compare/mass-tools@2.3.14...mass-tools@2.3.15) (2026-11-23)
 
 **Note:** Version bump only for package mass-tools

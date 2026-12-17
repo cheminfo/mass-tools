@@ -1,6 +1,6 @@
 {
   "name": "mf-generator",
-  "version": "3.3.26",
+  "version": "3.3.27",
   "description": "Generate molecular formula based on a range and filters",
   "main": "lib/src/index.js",
   "files": [
@@ -20,8 +20,8 @@
   "homepage": "https://github.com/cheminfo/mass-tools/tree/main/packages/mf-generator#readme",
   "dependencies": {
     "chemical-elements": "^2.3.3",
-    "mf-finder": "^3.4.26",
-    "mf-matcher": "^3.3.4",
+    "mf-finder": "^3.4.27",
+    "mf-matcher": "^3.3.5",
     "mf-parser": "^3.9.4",
     "mf-utilities": "^3.5.9",
     "sum-object-keys": "^1.0.2"

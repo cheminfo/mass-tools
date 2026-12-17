@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.8.4](https://github.com/cheminfo/mass-tools/compare/isotopic-distribution@3.8.3...isotopic-distribution@3.8.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* do not crash searchSimilarity on an ion with a negative atom count ([#353](https://github.com/cheminfo/mass-tools/issues/353)) ([c61c410](https://github.com/cheminfo/mass-tools/commit/c61c41054ff10f6f196944f9e0096e6e5ee0c3c0))
+* update ml-gsd, spectrum-generator and ml-fcnnls ([#354](https://github.com/cheminfo/mass-tools/issues/354)) ([43ec22f](https://github.com/cheminfo/mass-tools/commit/43ec22f04f9b0bbec6a9429a1d915c962eab24ea))
+
+
+
+
+
 ## [3.8.3](https://github.com/cheminfo/mass-tools/compare/isotopic-distribution@3.8.2...isotopic-distribution@3.8.3) (2026-11-23)
 
 **Note:** Version bump only for package isotopic-distribution

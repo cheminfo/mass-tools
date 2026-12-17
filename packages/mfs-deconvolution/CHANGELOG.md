@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.5.7](https://github.com/cheminfo/mass-tools/compare/mfs-deconvolution@2.5.6...mfs-deconvolution@2.5.7) (2026-12-17)
+
+
+### Bug Fixes
+
+* update ml-gsd, spectrum-generator and ml-fcnnls ([#354](https://github.com/cheminfo/mass-tools/issues/354)) ([43ec22f](https://github.com/cheminfo/mass-tools/commit/43ec22f04f9b0bbec6a9429a1d915c962eab24ea))
+
+
+
+
+
 ## [2.5.6](https://github.com/cheminfo/mass-tools/compare/mfs-deconvolution@2.5.5...mfs-deconvolution@2.5.6) (2026-11-23)
 
 **Note:** Version bump only for package mfs-deconvolution
