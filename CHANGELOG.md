@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.60.5](https://github.com/cheminfo/mass-tools/compare/v7.60.4...v7.60.5) (2026-12-17)
+
+
+### Bug Fixes
+
+* do not crash searchSimilarity on an ion with a negative atom count ([#353](https://github.com/cheminfo/mass-tools/issues/353)) ([c61c410](https://github.com/cheminfo/mass-tools/commit/c61c41054ff10f6f196944f9e0096e6e5ee0c3c0))
+* update ml-gsd, spectrum-generator and ml-fcnnls ([#354](https://github.com/cheminfo/mass-tools/issues/354)) ([43ec22f](https://github.com/cheminfo/mass-tools/commit/43ec22f04f9b0bbec6a9429a1d915c962eab24ea))
+
 ## [7.60.4](https://github.com/cheminfo/mass-tools/compare/v7.60.3...v7.60.4) (2026-11-23)
 
 
