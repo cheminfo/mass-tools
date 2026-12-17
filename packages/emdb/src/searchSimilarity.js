@@ -112,6 +112,8 @@ export async function searchSimilarity(emdb, options = {}) {
     });
 
     let distribution = isotopicDistribution.getDistribution();
+    // a negative number of atoms (e.g. (H+)-1 on a fully deuterated MF) gives no peak
+    if (distribution.length === 0) continue;
     // we need to define the comparison zone that depends of the charge
     let from, to;
     if (auto) {

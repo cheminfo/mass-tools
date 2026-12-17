@@ -466,7 +466,9 @@ describe('test isotopicDistribution', () => {
     const isotopicDistribution = new IsotopicDistribution('CH-1');
     const distribution = isotopicDistribution.getDistribution();
 
-    expect(distribution).toStrictEqual({ array: [] });
+    expect(distribution.array).toStrictEqual([]);
+    expect(distribution.xs).toStrictEqual([]);
+    expect(distribution.ys).toStrictEqual([]);
   });
 
   it('gaussian of N(H-1)', () => {

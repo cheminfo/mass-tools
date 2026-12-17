@@ -1,3 +1,4 @@
+import { IsotopicDistribution } from 'isotopic-distribution';
 import { toBeDeepCloseTo } from 'jest-matcher-deep-close-to';
 import { describe, expect, it } from 'vitest';
 
@@ -344,5 +345,25 @@ describe('test searchSimilarity', () => {
     });
 
     expect(results.test[0].ms.similarity.value).toBeCloseTo(0.995, 2);
+  });
+
+  it('should skip an ion with no isotopic distribution', async () => {
+    const emdb = new EMDB();
+    // C[2H]Cl3 has no 1H to lose, so its (H+)-1 ion has no distribution
+    await emdb.fromRange('C[2H]Cl3,CHCl3', { ionizations: '(H+)-1' });
+    const experimental = new IsotopicDistribution('CCl3(-)').getXY();
+    emdb.setExperimentalSpectrum(experimental);
+    const results = await emdb.searchSimilarity({
+      similarity: {
+        widthBottom: 0.05,
+        widthTop: 0.01,
+        zone: { auto: true },
+        common: 'second',
+      },
+    });
+
+    expect(results.generated).toHaveLength(1);
+    expect(results.generated[0].mf).toBe('CHCl3');
+    expect(results.generated[0].ms.similarity.value).toBeCloseTo(1, 3);
   });
 });
