@@ -23,7 +23,7 @@
     "cheminfo-types": "^1.16.0",
     "isotopic-distribution": "^3.8.4",
     "mf-generator": "^3.3.27",
-    "ml-fcnnls": "^3.1.0",
+    "ml-fcnnls": "^3.2.0",
     "ml-matrix": "^6.15.1",
     "ml-spectra-processing": "^14.35.1",
     "ms-spectrum": "^3.12.3"
