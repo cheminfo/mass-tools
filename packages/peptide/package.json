@@ -24,6 +24,6 @@
   ],
   "dependencies": {
     "mf-utilities": "^3.5.9",
-    "ml-spectra-processing": "^14.28.1"
+    "ml-spectra-processing": "^14.35.1"
   }
 }

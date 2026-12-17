@@ -30,14 +30,13 @@ export function blockFcnnls(fullMatrix) {
     const At = A.transpose();
     const b = Array.from(entry.target); // target
 
-    const w = fcnnlsVector(At, b);
-    const W = new Matrix([w]); // weights
-    const partialReconstructed = W.mmul(A).getRow(0);
+    const { K } = fcnnlsVector(At, b); // weights, as a column vector
+    const partialReconstructed = K.transpose().mmul(A).getRow(0);
     for (let i = 0; i < entry.columns.length; i++) {
       reconstructed[entry.columns[i]] = partialReconstructed[i];
     }
     for (let i = 0; i < entry.rows.length; i++) {
-      weights[entry.rows[i]] = w[i];
+      weights[entry.rows[i]] = K.get(i, 0);
     }
   }
   return {

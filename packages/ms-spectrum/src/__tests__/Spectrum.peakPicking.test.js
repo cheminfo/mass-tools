@@ -29,8 +29,8 @@ describe('peakPicking on Spectrum', () => {
 
     const peaksDataXY = spectrum.getPeaksAsDataXY();
 
-    expect(peaksDataXY.x).toHaveLength(136);
-    expect(peaksDataXY.y).toHaveLength(136);
+    expect(peaksDataXY.x).toHaveLength(139);
+    expect(peaksDataXY.y).toHaveLength(139);
   });
 
   it('1e6 points', () => {

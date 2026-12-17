@@ -20,7 +20,7 @@
   "homepage": "https://github.com/cheminfo/mass-tools/tree/main/packages/mf-matcher#readme",
   "dependencies": {
     "mf-utilities": "^3.5.9",
-    "ml-spectra-processing": "^14.28.1"
+    "ml-spectra-processing": "^14.35.1"
   },
   "devDependencies": {
     "jest-matcher-deep-close-to": "^3.0.2"

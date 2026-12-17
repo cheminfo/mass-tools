@@ -160,6 +160,9 @@ describe('test Spectrum', () => {
         to: 10,
         nbPoints: 10001,
       },
+      // By default the gaussian stops at 5e-4 of its height, and gsd picks
+      // that step as a second peak.
+      peakOptions: { factor: 5 },
     });
     const result = new Spectrum(data).peakPicking();
 
@@ -202,7 +205,7 @@ describe('test Spectrum', () => {
     let result = new Spectrum(data).peakPicking();
 
     expect(result).toBeDeepCloseTo([
-      { x: 4.975, y: 10491.836675359205, width: 0.2 },
+      { x: 4.975, y: 10157.477085866862, width: 0.2 },
     ]);
   });
 });
